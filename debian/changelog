@@ -1,4 +1,4 @@
-leste-config (1.159-1) unstable; urgency=medium
+leste-config (1.160-1) unstable; urgency=medium
 
   * add sgx mesa repository on OMAP devices
   * n900: install vol keys hwdb rule correctly
